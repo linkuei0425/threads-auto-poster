@@ -1,11 +1,7 @@
-✨ 美食 1：Luini Panzerotti
-📍 資訊：地址：Via Santa Radegonda 16, 20121 Milano
-營業時間：周一至周六 10:00 - 20:00（周日公休）
-必點推薦：經典番茄起司炸麵餃（Panzerotti）
-🗺️ 搜尋：Luini Panzerotti
+✨ 景點 1：伏見稻荷大社
+🚆 交通：搭乘京阪本線至「伏見稻荷站」，出站後步行約5分鐘即可抵達大社入口。
+🗺️ 搜尋：伏見稻荷大社
 
-✨ 美食 2：Marchesi 1824
-📍 資訊：地址：Via Santa Maria alla Porta 11/a, 20123 Milano
-營業時間：每日 07:30 - 20:00
-必點推薦：傳統水果塔、義式濃縮咖啡
-🗺️ 搜尋：Pasticceria Marchesi 1824
+✨ 景點 2：藍瓶咖啡 京都木屋町
+🚆 交通：搭乘京阪本線至「三條站」，從6號出口出站後步行約8分鐘，位於傳統木屋町通內。
+🗺️ 搜尋：Blue Bottle Coffee Kyoto Rokkaku
