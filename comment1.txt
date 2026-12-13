@@ -1,7 +1,11 @@
-✨ 景點 1：基督像
-🚆 交通：搭乘地鐵至 Cosme Velho 站，轉乘景點專用齒軌火車（Trem do Corcovado）直達山頂。
-🗺️ 搜尋：Christ the Redeemer Rio de Janeiro
+✨ 美食 1：Confeitaria Colombo
+📍 資訊：地址：Rua Gonçalves Dias, 32 - Centro, Rio de Janeiro
+營業時間：周一至周五 09:00 - 19:00，周六 09:00 - 17:00（周日公休）
+必點推薦：招牌傳統甜點 Quindim、義式水果塔與咖啡組合
+🗺️ 搜尋：Confeitaria Colombo Rio de Janeiro
 
-✨ 景點 2：賽勒隆階梯
-🚆 交通：搭乘地鐵至 Cinelândia 站，出站後步行約 15 分鐘即可抵達這條著名的彩繪階梯。
-🗺️ 搜尋：Escadaria Selaron
+✨ 美食 2：Bar do Mineiro
+📍 資訊：地址：Rua Paschoal Carlos Magno, 99 - Santa Teresa, Rio de Janeiro
+營業時間：周二至周日 11:00 - 23:00（周一公休）
+必點推薦：炸黑豆肉餅 (Bolinho de Feijoada)、燉牛肉配木薯粉
+🗺️ 搜尋：Bar do Mineiro Santa Teresa
